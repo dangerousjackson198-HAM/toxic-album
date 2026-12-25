@@ -1,4 +1,4 @@
-const CACHE = 'ta-pwa-v1';
+const CACHE = 'ta-pwa-v2';
 const SHELL = [
   './',
   './index.html',
